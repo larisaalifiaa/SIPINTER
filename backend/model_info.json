@@ -1,0 +1,349 @@
+{
+  "model": "Logistic Regression",
+  "C": 0.1,
+  "regularisasi": "L2",
+  "intersep": 0.4754,
+  "fitur_sistem": [
+    "prodi",
+    "semester",
+    "ipk",
+    "frekuensi",
+    "durasi",
+    "lama",
+    "prompt",
+    "n_tools",
+    "n_guna",
+    "q11",
+    "k1",
+    "k2",
+    "k3",
+    "k4",
+    "k5",
+    "k6",
+    "k7",
+    "k8"
+  ],
+  "fitur_stabil": [
+    "frekuensi",
+    "lama",
+    "prompt",
+    "n_tools",
+    "k1",
+    "k3",
+    "k4",
+    "k6",
+    "k7",
+    "k8"
+  ],
+  "jumlah_data": 168,
+  "jumlah_tinggi": 92,
+  "jumlah_rendah": 76,
+  "jumlah_uji": 34,
+  "ambang_skor": 4.0,
+  "metrik_uji": {
+    "accuracy": 0.706,
+    "precision": 0.696,
+    "recall": 0.842,
+    "f1": 0.762,
+    "auc": 0.737
+  },
+  "metrik_cv": {
+    "accuracy": 0.696,
+    "precision": 0.703,
+    "recall": 0.772,
+    "f1": 0.736,
+    "auc": 0.729
+  },
+  "metrik_cv_16_fitur": {
+    "accuracy": 0.696,
+    "precision": 0.692,
+    "recall": 0.804,
+    "f1": 0.744,
+    "auc": 0.75
+  },
+  "faktor": [
+    {
+      "fitur": "nominal__prompt_Prompt rinci dengan konteks, peran AI, dan format output yang diinginkan",
+      "kolom": "prompt",
+      "label": "Cara menulis prompt (Prompt rinci dengan konteks, peran AI, dan format output yang diinginkan)",
+      "koefisien": -0.4101,
+      "odds_ratio": 0.664,
+      "stabil": true
+    },
+    {
+      "fitur": "numerik__k4",
+      "kolom": "k4",
+      "label": "Membandingkan jawaban AI dengan sumber lain",
+      "koefisien": 0.3821,
+      "odds_ratio": 1.465,
+      "stabil": true
+    },
+    {
+      "fitur": "ordinal__frekuensi",
+      "kolom": "frekuensi",
+      "label": "Frekuensi memakai AI",
+      "koefisien": 0.3397,
+      "odds_ratio": 1.404,
+      "stabil": true
+    },
+    {
+      "fitur": "ordinal__k8",
+      "kolom": "k8",
+      "label": "Waktu memakai AI",
+      "koefisien": 0.2895,
+      "odds_ratio": 1.336,
+      "stabil": true
+    },
+    {
+      "fitur": "numerik__k1",
+      "kolom": "k1",
+      "label": "Mencoba sendiri sebelum bertanya ke AI",
+      "koefisien": 0.2869,
+      "odds_ratio": 1.332,
+      "stabil": true
+    },
+    {
+      "fitur": "numerik__n_tools",
+      "kolom": "n_tools",
+      "label": "Jumlah AI tools",
+      "koefisien": 0.2543,
+      "odds_ratio": 1.29,
+      "stabil": true
+    },
+    {
+      "fitur": "numerik__k6",
+      "kolom": "k6",
+      "label": "Latihan soal dengan AI",
+      "koefisien": 0.2136,
+      "odds_ratio": 1.238,
+      "stabil": true
+    },
+    {
+      "fitur": "ordinal__k3",
+      "kolom": "k3",
+      "label": "Revisi prompt",
+      "koefisien": 0.2059,
+      "odds_ratio": 1.229,
+      "stabil": true
+    },
+    {
+      "fitur": "numerik__k7",
+      "kolom": "k7",
+      "label": "Belajar materi sebelum kuliah dengan AI",
+      "koefisien": 0.198,
+      "odds_ratio": 1.219,
+      "stabil": true
+    },
+    {
+      "fitur": "ordinal__lama",
+      "kolom": "lama",
+      "label": "Lama memakai AI",
+      "koefisien": 0.1591,
+      "odds_ratio": 1.172,
+      "stabil": true
+    },
+    {
+      "fitur": "nominal__prompt_Prompt singkat (1-2 kalimat)",
+      "kolom": "prompt",
+      "label": "Cara menulis prompt (Prompt singkat (1-2 kalimat))",
+      "koefisien": -0.0911,
+      "odds_ratio": 0.913,
+      "stabil": true
+    },
+    {
+      "fitur": "ordinal__k5",
+      "kolom": "k5",
+      "label": "Cara memakai jawaban AI",
+      "koefisien": 0.1698,
+      "odds_ratio": 1.185,
+      "stabil": false
+    },
+    {
+      "fitur": "ordinal__ipk",
+      "kolom": "ipk",
+      "label": "IPK",
+      "koefisien": -0.136,
+      "odds_ratio": 0.873,
+      "stabil": false
+    },
+    {
+      "fitur": "ordinal__durasi",
+      "kolom": "durasi",
+      "label": "Durasi harian memakai AI",
+      "koefisien": 0.1167,
+      "odds_ratio": 1.124,
+      "stabil": false
+    },
+    {
+      "fitur": "ordinal__k2",
+      "kolom": "k2",
+      "label": "Jenis permintaan ke AI",
+      "koefisien": 0.0653,
+      "odds_ratio": 1.068,
+      "stabil": false
+    },
+    {
+      "fitur": "numerik__q11",
+      "kolom": "q11",
+      "label": "Kebiasaan memeriksa ulang hasil AI",
+      "koefisien": -0.0652,
+      "odds_ratio": 0.937,
+      "stabil": false
+    },
+    {
+      "fitur": "nominal__prodi_Teknik Komputer",
+      "kolom": "prodi",
+      "label": "Program studi (Teknik Komputer)",
+      "koefisien": -0.0448,
+      "odds_ratio": 0.956,
+      "stabil": false
+    },
+    {
+      "fitur": "ordinal__semester",
+      "kolom": "semester",
+      "label": "Semester",
+      "koefisien": 0.0245,
+      "odds_ratio": 1.025,
+      "stabil": false
+    },
+    {
+      "fitur": "nominal__prodi_Sistem Informasi",
+      "kolom": "prodi",
+      "label": "Program studi (Sistem Informasi)",
+      "koefisien": 0.0134,
+      "odds_ratio": 1.013,
+      "stabil": false
+    },
+    {
+      "fitur": "numerik__n_guna",
+      "kolom": "n_guna",
+      "label": "Jumlah kegunaan AI",
+      "koefisien": -0.0053,
+      "odds_ratio": 0.995,
+      "stabil": false
+    }
+  ],
+  "pembanding": {
+    "k1": {
+      "1": {
+        "n": 11,
+        "persen_tinggi": 36.4
+      },
+      "2": {
+        "n": 40,
+        "persen_tinggi": 45.0
+      },
+      "3": {
+        "n": 58,
+        "persen_tinggi": 56.9
+      },
+      "4": {
+        "n": 38,
+        "persen_tinggi": 60.5
+      },
+      "5": {
+        "n": 21,
+        "persen_tinggi": 66.7
+      }
+    },
+    "k4": {
+      "1": {
+        "n": 8,
+        "persen_tinggi": 12.5
+      },
+      "2": {
+        "n": 29,
+        "persen_tinggi": 37.9
+      },
+      "3": {
+        "n": 68,
+        "persen_tinggi": 52.9
+      },
+      "4": {
+        "n": 47,
+        "persen_tinggi": 68.1
+      },
+      "5": {
+        "n": 16,
+        "persen_tinggi": 75.0
+      }
+    },
+    "k6": {
+      "1": {
+        "n": 23,
+        "persen_tinggi": 39.1
+      },
+      "2": {
+        "n": 60,
+        "persen_tinggi": 43.3
+      },
+      "3": {
+        "n": 51,
+        "persen_tinggi": 64.7
+      },
+      "4": {
+        "n": 29,
+        "persen_tinggi": 65.5
+      },
+      "5": {
+        "n": 5,
+        "persen_tinggi": 100.0
+      }
+    },
+    "k8": {
+      "Hanya saat mendekati deadline": {
+        "n": 31,
+        "persen_tinggi": 29.0
+      },
+      "Rutin terjadwal untuk belajar": {
+        "n": 58,
+        "persen_tinggi": 74.1
+      },
+      "Saat ada tugas": {
+        "n": 79,
+        "persen_tinggi": 50.6
+      }
+    },
+    "frekuensi": {
+      "Jarang (1-2 kali/bulan)": {
+        "n": 20,
+        "persen_tinggi": 25.0
+      },
+      "Kadang-kadang (1-2 kali/minggu)": {
+        "n": 25,
+        "persen_tinggi": 16.0
+      },
+      "Sering (3-5 kali/minggu)": {
+        "n": 69,
+        "persen_tinggi": 68.1
+      },
+      "Setiap hari": {
+        "n": 54,
+        "persen_tinggi": 66.7
+      }
+    },
+    "n_tools": {
+      "1": {
+        "n": 42,
+        "persen_tinggi": 54.8
+      },
+      "2": {
+        "n": 46,
+        "persen_tinggi": 37.0
+      },
+      "3": {
+        "n": 43,
+        "persen_tinggi": 55.8
+      },
+      "4": {
+        "n": 21,
+        "persen_tinggi": 66.7
+      },
+      "5": {
+        "n": 16,
+        "persen_tinggi": 87.5
+      }
+    }
+  },
+  "versi_sklearn": "1.9.1"
+}
